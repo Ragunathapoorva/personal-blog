@@ -1,4 +1,6 @@
-# Ragunath.S  A fresher's personal journal and blog of journey from campus to what comes next!
+# Ragunath.S - documentary
+
+### A fresher personal journal and blog of journey from campus to what comes next!
 A personal space to document the journey, share experiences, and explore ideas. rRagunath.S is a personal publishing platform built to document life after graduation, the journey from fresher to professional, software development experiences, AI projects, career lessons, and the technologies shaping the future.
 The platform combines a minimal editorial design with a comfortable reading experience, making every article feel like a page from a personal journal.
 A React + Vite personal blog for Ragunath's real experiences after college, job searching, learning technology and finding his way into the professional world.
