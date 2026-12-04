@@ -76,8 +76,8 @@ npm run dev
 Open the local URL printed by Vite.
 
 ## Admin prototype
-- Visit `/admin/login`.
-- Demo password: `journal2026`.
+- Visit `********
+- Demo password: ********
 - Create, edit, delete, publish and save draft stories.
 - Posts are saved in this browser's `localStorage`.
 
