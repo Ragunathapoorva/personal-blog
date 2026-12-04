@@ -2,6 +2,31 @@
 
 A React + Vite personal blog for Ragunath's real experiences after college, job searching, learning technology and finding his way into the professional world.
 
+
+## Screenshots
+## Screenshots
+
+### Homepage
+
+![Homepage](src/assets/main.png.png)
+
+### Article Page
+
+![Article Page](src/assets/mainPage.png.png)
+
+### Writing Blogs
+
+![Writing Blogs](src/assets/writing.png)
+### Homepage
+![Homepage](src/assets/main.png.png)
+
+### Article Page
+![Article](src/assets/mainPage.png.png)
+
+### writing blogs View
+![blogs](src/assets/writing.png)
+
+
 ## Run locally
 ```bash
 npm install
@@ -39,4 +64,4 @@ For a real public blog, connect Supabase:
 5. Add Supabase Storage for cover images.
 6. Replace the demo login and localStorage data layer with Supabase Auth/Database/Storage.
 
-Do not deploy the demo password as if it were secure.
+Do not deploy the demo password as if it were secure. 
