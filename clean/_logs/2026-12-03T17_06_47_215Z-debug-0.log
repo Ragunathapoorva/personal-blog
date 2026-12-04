@@ -1,0 +1,19 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\Admin\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.21.3
+2 info using node@v24.12.0
+3 silly config load:file:C:\Users\Admin\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Admin\Downloads\ragunath-personal-journal-updated\ragunath-personal-journal\.npmrc
+5 silly config load:file:C:\Users\Admin\.npmrc
+6 silly config load:file:C:\Users\Admin\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm fund
+8 verbose argv "fund"
+9 verbose logfile logs-max:10 dir:C:\Users\Admin\Downloads\ragunath-personal-journal-updated\ragunath-personal-journal\clean\_logs\2026-12-03T17_06_47_215Z-
+10 verbose logfile C:\Users\Admin\Downloads\ragunath-personal-journal-updated\ragunath-personal-journal\clean\_logs\2026-12-03T17_06_47_215Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 verbose cwd C:\Users\Admin\Downloads\ragunath-personal-journal-updated\ragunath-personal-journal
+14 verbose os Windows_NT 10.0.26200
+15 verbose node v24.12.0
+16 verbose npm  v11.21.3
+17 verbose exit 0
+18 info ok
