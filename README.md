@@ -90,19 +90,7 @@ The journal includes the original two articles, followed by four new long-form s
 5. I’m Documenting the Job Hunt in Public. Here’s Why.
 6. AI Is Becoming Part of the Basics: A Fresher’s Guide to Learning It Without the Hype.
 
-The new articles use section headings and readable paragraphs. Existing articles and their content are preserved. The site footer includes direct email, GitHub and LinkedIn links.
-
-## Important before public deployment
-This is still a frontend prototype, not production-secure authentication. The demo password is visible in the client bundle and browser storage is local to one browser. Posts created here will NOT automatically appear for other visitors or on another device.
-
-The article like button remembers a like only in the visitor's current browser. It does not create a shared public like count.
-
-For a real public blog, connect Supabase:
-1. Create a Supabase project.
-2. Enable Supabase Auth and create your admin user.
-3. Create a `posts` table with row-level security (public can read published posts; only authenticated admin can insert/update/delete).
-4. Create a likes table with suitable policies if you want shared like counts.
-5. Add Supabase Storage for cover images.
+### ------------------------thank you for visiting----------------------
 6. Replace the demo login and localStorage data layer with Supabase Auth/Database/Storage.
 
 Do not deploy the demo password as if it were secure. 
