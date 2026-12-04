@@ -91,6 +91,4 @@ The journal includes the original two articles, followed by four new long-form s
 6. AI Is Becoming Part of the Basics: A Fresher’s Guide to Learning It Without the Hype.
 
 ### ------------------------thank you for visiting----------------------
-6. Replace the demo login and localStorage data layer with Supabase Auth/Database/Storage.
-
-Do not deploy the demo password as if it were secure. 
+. 
