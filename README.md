@@ -1,9 +1,9 @@
-# ragunath. — A fresher's personal journal
+# ragunath.  A fresher's personal journal
 
 A React + Vite personal blog for Ragunath's real experiences after college, job searching, learning technology and finding his way into the professional world.
 
 
-## Screenshots
+
 ## Screenshots
 
 ### Homepage
@@ -26,7 +26,45 @@ A React + Vite personal blog for Ragunath's real experiences after college, job 
 ### writing blogs View
 ![blogs](src/assets/writing.png)
 
-
+### structure of the web 
+```
+ragunath-personal-journal/
+│
+├── public/
+│   ├── favicon.ico
+│   └── images/
+│
+├── src/
+│   ├── assets/
+│   │   ├── main.png.png
+│   │   ├── mainPage.png.png
+│   │   └── writing.png
+│   │
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Footer.jsx
+│   │   ├── BlogCard.jsx
+│   │   └── ...
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Article.jsx
+│   │   └── ...
+│   │
+│   ├── data/
+│   │   └── posts.js
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+├── README.md
+└── vite.config.js
+```
 ## Run locally
 ```bash
 npm install
