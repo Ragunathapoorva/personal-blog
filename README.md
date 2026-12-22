@@ -1,6 +1,6 @@
  <div align="center">
 
-# ragunath Suresh
+# Ragunath Suresh
 
 ### A Personal Journal. A Journey in Progress 
 
